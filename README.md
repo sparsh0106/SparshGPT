@@ -33,3 +33,9 @@ streamlit run main.py
 - The chat model and compatible API endpoint are configured in `main.py`.
 - Prompts are sent to the configured service. Avoid submitting passwords, private records, or other sensitive information.
 - This is a lightweight personal project, not a production chatbot or a source of professional advice.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
